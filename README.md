@@ -4,7 +4,7 @@ A closed-loop speed controller for a 12 V DC motor. The user types a target spee
 
 The controller was designed from a mathematical model of the motor and tuned with the Ziegler-Nichols step-response method, using speed data measured on the motor itself.
 
-Built with Sakariyah Ibrahim Temitope.
+
 
 | Finished unit | Inside the enclosure |
 |---|---|
